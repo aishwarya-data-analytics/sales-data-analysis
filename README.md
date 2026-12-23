@@ -43,3 +43,7 @@ This personal project analyses retail sales data to understand sales performance
 
 ## Project Type
 Personal Portfolio Project
+
+## Power BI Dashboard Preview
+
+![Sales Dashboard](./Sales_Dashboard_Preview.png)
